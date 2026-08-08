@@ -12,7 +12,7 @@ export default defineConfig({
         name: 'García Reporta',
         short_name: 'García Reporta',
         description: 'Reporta problemas en tu municipio de García, N.L.',
-        theme_color: '#B5261E',
+        theme_color: '#9a2242',
         background_color: '#ffffff',
         display: 'standalone',
         orientation: 'portrait',
